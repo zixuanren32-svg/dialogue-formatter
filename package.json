@@ -16,7 +16,7 @@
     "dist": "pnpm build && electron-builder",
     "dist:mac": "pnpm build && electron-builder --mac zip",
     "dist:mac:dmg": "pnpm build && electron-builder --mac dmg",
-    "dist:win": "pnpm build && electron-builder --win"
+    "dist:win": "pnpm build && electron-builder --win --publish never"
   },
   "dependencies": {
     "lucide-react": "^0.468.0",
